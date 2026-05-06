@@ -1,2 +1,2 @@
 # quanta-reader-ios
-Unofficial personal iOS reader for Quanta Magazine, built with SwiftUI (100% vibecoded using GPT-5).
+UNOFFICIAL personal iOS reader for Quanta Magazine, built with SwiftUI (100% vibecoded using GPT-5).
